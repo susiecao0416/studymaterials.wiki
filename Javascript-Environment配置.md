@@ -8,7 +8,7 @@ https://nodejs.org/en/download/releases/
 ### 2 命令使用
 `nvm install 12.14.1 //安装某个node版本` 
 `nvm uninstall 12.14.1 //卸载某个node版本` 
-`nvm list //显示安装的各个node版本` 
+`nvm list //显示安装的各个node版本`  
 `nvm use 12.14.1 //切换某个版本` 
 
 ## NPM安装
